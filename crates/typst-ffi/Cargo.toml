@@ -1,0 +1,21 @@
+[package]
+name = "typst-ffi"
+description = "C ABI for Typst syntax highlighting."
+version = { workspace = true }
+rust-version = { workspace = true }
+authors = { workspace = true }
+edition = { workspace = true }
+homepage = { workspace = true }
+repository = { workspace = true }
+license = { workspace = true }
+publish = false
+
+[lib]
+name = "typst_ffi"
+crate-type = ["cdylib"]
+
+[dependencies]
+typst-syntax = { workspace = true }
+
+[lints]
+workspace = true

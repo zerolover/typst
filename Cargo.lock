@@ -3212,6 +3212,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "typst-ffi"
+version = "0.15.1"
+dependencies = [
+ "typst-syntax",
+]
+
+[[package]]
 name = "typst-fuzz"
 version = "0.15.1"
 dependencies = [

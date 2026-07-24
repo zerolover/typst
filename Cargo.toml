@@ -163,6 +163,13 @@ opt-level = 2
 lto = "thin"
 codegen-units = 1
 
+[profile.release-ffi]
+inherits = "release"
+lto = true
+strip = true
+opt-level = 3
+codegen-units = 1
+
 [profile.release.package."typst-cli"]
 strip = true
 
